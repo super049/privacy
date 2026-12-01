@@ -14,14 +14,14 @@
 </head>
 <body>
 <h1>Informativa sulla privacy di PitMate</h1>
-<p class="muted">Ultimo aggiornamento: 30 novembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 2 dicembre 2026</p>
 
 <p>PitMate è un'app per gestire i propri veicoli: scadenze (bollo, assicurazione, revisione, pneumatici), manutenzioni, rifornimenti e documenti. Questa informativa spiega quali dati usa l'app, perché e come puoi controllarli.</p>
 
 <h2>In breve</h2>
 <ul>
   <li>Puoi usare PitMate <strong>senza account</strong>: in quel caso tutto resta solo sul tuo dispositivo e l'app non invia dati a nessuno.</li>
-  <li>Con l'abbonamento <strong>PitMate Pro</strong> puoi <strong>accedere con Google</strong> per sincronizzare il garage nel cloud e ritrovarlo su tutti i tuoi telefoni, allegati compresi.</li>
+  <li>Se hai ricevuto un <strong>invito</strong> puoi <strong>accedere con Google</strong> per sincronizzare il garage nel cloud e ritrovarlo su tutti i tuoi telefoni, allegati compresi. È una funzione facoltativa e gratuita, per ora in prova con un piccolo gruppo di persone.</li>
   <li>Niente pubblicità, niente vendita di dati, nessuno strumento di analisi o tracciamento.</li>
   <li>Puoi eliminare account e dati in qualsiasi momento, dall'app o scrivendoci.</li>
 </ul>
@@ -32,19 +32,18 @@
 <h2>Uso senza account</h2>
 <p>Veicoli, scadenze, interventi di manutenzione, rifornimenti, note e documenti allegati (foto e PDF) vengono salvati nella memoria interna del dispositivo, nello spazio riservato all'app. Lo sviluppatore non ha accesso a questi dati. In questa modalità l'app non si collega a nessun server.</p>
 
-<h2>Accesso con Google e sincronizzazione (facoltativi, PitMate Pro)</h2>
+<h2>Accesso con Google e sincronizzazione (facoltativi, su invito)</h2>
 <p>Se accedi con Google dalle Impostazioni, vengono trattati:</p>
 <ul>
   <li><strong>Dati dell'account</strong>: nome, indirizzo email, foto del profilo e identificativo dell'account Google, per riconoscerti e mostrarti con quale account sei collegato;</li>
   <li><strong>Contenuti che inserisci</strong>: veicoli (nome, marca, modello, targa, anno, alimentazione, chilometri, prezzo della ricarica a casa); scadenze (tipo, data, importo, promemoria, pagamenti); interventi di manutenzione (tipo, data, chilometri, costo, officina, descrizione, prossima scadenza); rifornimenti (data, chilometri, quantità, prezzo, importo); documenti (titolo, categoria, data, note);</li>
-  <li><strong>Allegati</strong> che scegli di aggiungere (foto e PDF di documenti, ricevute e fatture).</li>
+  <li><strong>Allegati</strong> che scegli di aggiungere (foto e PDF di documenti, ricevute e fatture), fino a 100 MB in tutto: le foto vengono ridotte e private dei dati nascosti, come la posizione GPS, prima dell'invio; i PDF vengono inviati così come sono;</li>
+  <li><strong>Dati tecnici</strong>: un codice casuale creato dall'app su ogni telefono (serve a capire da quale telefono arriva una modifica), la data delle modifiche, lo spazio occupato dagli allegati, l'indirizzo IP e le informazioni che Google usa per la sicurezza dell'accesso e per verificare che le richieste arrivino dalla vera PitMate (Firebase App Check e Play Integrity).</li>
 </ul>
+<p><strong>Inviti</strong>: per far entrare le persone invitate conserviamo il loro indirizzo email, che ci hanno dato loro stesse. Se provi ad accedere senza invito, l'accesso appena creato viene eliminato subito e nessun dato del garage viene inviato. Puoi chiederci di togliere il tuo indirizzo in qualsiasi momento.</p>
 <p>Prima della prima sincronizzazione l'app salva sul dispositivo una copia di sicurezza dei dati già presenti; poi i dati del telefono e quelli del tuo account vengono uniti.</p>
-<p>Questi dati sono conservati su <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore e Cloud Storage), che agisce come fornitore per conto di Emme Labs. Il database si trova nell'Unione Europea (Milano), gli allegati negli Stati Uniti. I trasferimenti fuori dall'Unione Europea avvengono con le garanzie previste dal GDPR (EU-U.S. Data Privacy Framework, a cui Google aderisce, e clausole contrattuali standard). Maggiori informazioni: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
-<p>La base giuridica è la fornitura del servizio che hai richiesto (art. 6.1.b GDPR).</p>
-
-<h2>Abbonamento</h2>
-<p>L'abbonamento PitMate Pro si acquista e si gestisce tramite <strong>Google Play</strong>: il pagamento è trattato da Google secondo la sua informativa e noi non vediamo i dati della tua carta. Per verificare che l'abbonamento sia attivo, l'app invia a un nostro servizio (Firebase Cloud Functions, in Europa) il codice dell'acquisto, che Google Play ci conferma con la data di scadenza. Conserviamo solo lo stato dell'abbonamento e la sua scadenza, collegati al tuo account.</p>
+<p>Questi dati sono conservati su <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions e App Check), che agisce come fornitore per conto di Emme Labs. Il database si trova nell'Unione Europea (Milano); gli allegati, il calcolo dello spazio che occupano e i dati dell'account possono essere trattati negli Stati Uniti. I trasferimenti fuori dall'Unione Europea avvengono con le garanzie previste dal GDPR (EU-U.S. Data Privacy Framework, a cui Google aderisce, e clausole contrattuali standard). Maggiori informazioni: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+<p>La base giuridica è la fornitura del servizio che hai richiesto (art. 6.1.b GDPR); per le verifiche di sicurezza è il legittimo interesse a proteggere il servizio dagli abusi (art. 6.1.f GDPR).</p>
 
 <h2>Sicurezza</h2>
 <p>I dati viaggiano su connessione cifrata. Le regole di accesso del database e dello spazio per gli allegati permettono di leggere e modificare i dati di un account solo a chi vi ha effettuato l'accesso.</p>
@@ -54,20 +53,20 @@
   <li><strong>Fotocamera</strong>: solo quando scegli di fotografare un documento o una ricevuta da allegare.</li>
   <li><strong>File e foto</strong>: solo quando scegli tu un file o un'immagine da allegare.</li>
   <li><strong>Notifiche, sveglie e avvio del dispositivo</strong>: per ricordarti le scadenze all'orario giusto, anche dopo un riavvio del telefono. I promemoria sono programmati sul dispositivo: per mostrarli non viene inviato alcun dato.</li>
-  <li><strong>Internet</strong>: solo per l'accesso con Google, la sincronizzazione e l'abbonamento. Senza account l'app non lo usa.</li>
+  <li><strong>Internet</strong>: solo per l'accesso con Google e la sincronizzazione. Senza account l'app non lo usa.</li>
 </ul>
 
 <h2>Condivisione</h2>
-<p>Oltre ai fornitori indicati sopra (Google Firebase e Google Play), i dati lasciano il dispositivo solo se lo decidi tu, per esempio quando condividi o esporti un documento, un backup o un report PDF con un'altra app. In quel caso si applica l'informativa dell'app che scegli.</p>
+<p>Oltre al fornitore indicato sopra (Google), i dati lasciano il dispositivo solo se lo decidi tu, per esempio quando condividi o esporti un documento, un backup o un report PDF con un'altra app. In quel caso si applica l'informativa dell'app che scegli.</p>
 
 <h2>Backup di sistema</h2>
 <p>Se sul tuo dispositivo è attivo il backup di Android, il sistema potrebbe includere i dati dell'app nel backup del tuo account Google, secondo le impostazioni e l'informativa di Google.</p>
 
 <h2>Conservazione ed eliminazione</h2>
 <ul>
-  <li>Finché l'abbonamento è attivo, i dati nel cloud restano nel tuo account.</li>
-  <li><strong>Se l'abbonamento scade</strong>, la sincronizzazione si ferma e sul telefono resta tutto. I dati nel cloud vengono conservati per <strong>12 mesi</strong>, così rinnovando li ritrovi; poi vengono cancellati, con un avviso nell'app prima della cancellazione.</li>
-  <li>Se ti disconnetti senza eliminare l'account, i dati restano nel cloud e li ritrovi al prossimo accesso (entro gli stessi limiti).</li>
+  <li>I dati nel cloud restano nel tuo account finché non li elimini.</li>
+  <li><strong>Se la prova finisce o l'invito viene tolto</strong>, la sincronizzazione si ferma e sul telefono resta tutto. Prima di cancellare i tuoi dati dal cloud ti avvisiamo via email almeno <strong>30 giorni</strong> prima.</li>
+  <li>Se ti disconnetti senza eliminare l'account, i dati restano nel cloud e li ritrovi al prossimo accesso.</li>
 </ul>
 <p>Quando elimini un allegato o l'account, gli allegati spariscono subito dall'app ma restano recuperabili solo da noi per <strong>7 giorni</strong>, per rimediare a eventuali errori; poi vengono cancellati in modo definitivo.</p>
 <p>Puoi cancellare account e dati in qualsiasi momento:</p>
